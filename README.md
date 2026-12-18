@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # EXIF
 
 Sure, I'll outline a script that iterates over all the images in an input folder, generates captions and EXIF data for each image using AI, and then saves the renamed images with their new captions and EXIF data to an output folder. This script uses the Hugging Face Transformers library for image captioning and the Pillow library for handling images and EXIF data. 
